@@ -1,0 +1,570 @@
+{
+  "XIV LO im. Stanisława Staszica": {
+    "pozycja_warszawa": "1",
+    "typ_rankingu": "licea"
+  },
+  "IX LO im. Klementyny Hoffmanowej": {
+    "pozycja_warszawa": "2",
+    "typ_rankingu": "licea"
+  },
+  "XXVII LO im. Tadeusza Czackiego": {
+    "pozycja_warszawa": "3",
+    "typ_rankingu": "licea"
+  },
+  "2 SLO z Oddz. Międzynar. im. P. Jasienicy STO": {
+    "pozycja_warszawa": "4",
+    "typ_rankingu": "licea"
+  },
+  "VIII LO im. Władysława IV": {
+    "pozycja_warszawa": "5",
+    "typ_rankingu": "licea"
+  },
+  "LXIV LO im. Stanisława Ignacego Witkiewicza \"Witkacego\"": {
+    "pozycja_warszawa": "6",
+    "typ_rankingu": "licea"
+  },
+  "II LO z Oddz. Dwujęz. im. Stefana Batorego": {
+    "pozycja_warszawa": "7",
+    "typ_rankingu": "licea"
+  },
+  "Społeczne LO nr 4 im. Batalionu AK \"Parasol\"": {
+    "pozycja_warszawa": "8",
+    "typ_rankingu": "licea"
+  },
+  "XVIII LO im. Jana Zamoyskiego": {
+    "pozycja_warszawa": "9",
+    "typ_rankingu": "licea"
+  },
+  "V LO im. Księcia Józefa Poniatowskiego": {
+    "pozycja_warszawa": "10",
+    "typ_rankingu": "licea"
+  },
+  "XXXIII LO Dwujęzyczne im. Mikołaja Kopernika": {
+    "pozycja_warszawa": "11",
+    "typ_rankingu": "licea"
+  },
+  "Niepubliczne LO nr 81 SGH": {
+    "pozycja_warszawa": "12",
+    "typ_rankingu": "licea"
+  },
+  "VII LO im. Juliusza Słowackiego": {
+    "pozycja_warszawa": "13",
+    "typ_rankingu": "licea"
+  },
+  "XVII LO z Oddz. Dwujęz. im. A. F. Modrzewskiego": {
+    "pozycja_warszawa": "14",
+    "typ_rankingu": "licea"
+  },
+  "XL LO z Oddz. Dwujęz. im. Stefana Żeromskiego": {
+    "pozycja_warszawa": "15",
+    "typ_rankingu": "licea"
+  },
+  "CXXII LO im. Ignacego Domeyki": {
+    "pozycja_warszawa": "16",
+    "typ_rankingu": "licea"
+  },
+  "LXVII LO im. Jana Nowaka-Jeziorańskiego": {
+    "pozycja_warszawa": "17",
+    "typ_rankingu": "licea"
+  },
+  "XV LO z Oddz. Dwujęz. im. Narcyzy Żmichowskiej": {
+    "pozycja_warszawa": "18",
+    "typ_rankingu": "licea"
+  },
+  "XI LO im. Mikołaja Reja": {
+    "pozycja_warszawa": "19",
+    "typ_rankingu": "licea"
+  },
+  "XXII LO z Oddz. Dwujęz. im. Jose Marti": {
+    "pozycja_warszawa": "20",
+    "typ_rankingu": "licea"
+  },
+  "XIX LO im. Powstańców Warszawy": {
+    "pozycja_warszawa": "21",
+    "typ_rankingu": "licea"
+  },
+  "VI LO im. Tadeusza Reytana": {
+    "pozycja_warszawa": "22",
+    "typ_rankingu": "licea"
+  },
+  "XXVIII LO im. Jana Kochanowskiego": {
+    "pozycja_warszawa": "23",
+    "typ_rankingu": "licea"
+  },
+  "XLI LO im. Joachima Lelewela": {
+    "pozycja_warszawa": "24",
+    "typ_rankingu": "licea"
+  },
+  "Wielokulturowe Liceum Humanistyczne im. J. Kuronia": {
+    "pozycja_warszawa": "25",
+    "typ_rankingu": "licea"
+  },
+  "CLV LO z Oddz. Dwujęz. Im. Bohaterek Powstania Warszawskiego": {
+    "pozycja_warszawa": "26",
+    "typ_rankingu": "licea"
+  },
+  "\"Żagle\" LO Stowarzyszenia Sternik": {
+    "pozycja_warszawa": "27",
+    "typ_rankingu": "licea"
+  },
+  "Bednarska Szkoła Realna": {
+    "pozycja_warszawa": "28",
+    "typ_rankingu": "licea"
+  },
+  "XXXVII LO im. Jarosława Dąbrowskiego": {
+    "pozycja_warszawa": "29",
+    "typ_rankingu": "licea"
+  },
+  "XXXIV LO z Oddz. Dwujęz. im. Miguela de Cervantesa": {
+    "pozycja_warszawa": "30",
+    "typ_rankingu": "licea"
+  },
+  "CLVII LO im. Marii Skłodowskiej-Curie": {
+    "pozycja_warszawa": "31",
+    "typ_rankingu": "licea"
+  },
+  "XXI LO im. Hugona Kołłątaja": {
+    "pozycja_warszawa": "32",
+    "typ_rankingu": "licea"
+  },
+  "LXXXI LO im. Aleksandra Fredry": {
+    "pozycja_warszawa": "33",
+    "typ_rankingu": "licea"
+  },
+  "XXXV LO z Oddz. Dwujęz. im. Bolesława Prusa": {
+    "pozycja_warszawa": "34",
+    "typ_rankingu": "licea"
+  },
+  "Liceum Miodowa": {
+    "pozycja_warszawa": "35",
+    "typ_rankingu": "licea"
+  },
+  "Wojskowe Ogólnokształcące Liceum Informatyczne": {
+    "pozycja_warszawa": "36",
+    "typ_rankingu": "licea"
+  },
+  "PLO Sióstr Nazaretanek z Oddz. Międzynarodowymi": {
+    "pozycja_warszawa": "37",
+    "typ_rankingu": "licea"
+  },
+  "LXX LO im. Aleksandra Kamińskiego": {
+    "pozycja_warszawa": "38",
+    "typ_rankingu": "licea"
+  },
+  "LO Przymierza Rodzin im. Jana Pawła II": {
+    "pozycja_warszawa": "39",
+    "typ_rankingu": "licea"
+  },
+  "XVI LO z Oddz. Dwujęz. im. Stefanii Sempołowskiej": {
+    "pozycja_warszawa": "40",
+    "typ_rankingu": "licea"
+  },
+  "I Społeczne LO z Oddz. Dwujęz. im. Maharadży Jam Saheba Digvijay Sinhji": {
+    "pozycja_warszawa": "41",
+    "typ_rankingu": "licea"
+  },
+  "Prywatne LO Sióstr Zmartwychwstanek": {
+    "pozycja_warszawa": "42",
+    "typ_rankingu": "licea"
+  },
+  "Autorskie LO Niepubl. nr 42": {
+    "pozycja_warszawa": "43",
+    "typ_rankingu": "licea"
+  },
+  "XXIV LO im. Cypriana  K. Norwida": {
+    "pozycja_warszawa": "44",
+    "typ_rankingu": "licea"
+  },
+  "NLO im. Roberta Schumana Fundacji \"Primus\"": {
+    "pozycja_warszawa": "45",
+    "typ_rankingu": "licea"
+  },
+  "XCIV LO im. gen. Stanisława Maczka": {
+    "pozycja_warszawa": "46",
+    "typ_rankingu": "licea"
+  },
+  "X LO im. Królowej Jadwigi": {
+    "pozycja_warszawa": "47",
+    "typ_rankingu": "licea"
+  },
+  "XLIX LO z Oddz. Dwujęz. im. J. W. Goethego": {
+    "pozycja_warszawa": "48",
+    "typ_rankingu": "licea"
+  },
+  "Społeczne LO Startowa 4K": {
+    "pozycja_warszawa": "49",
+    "typ_rankingu": "licea"
+  },
+  "XII LO im. Henryka Sienkiewicza": {
+    "pozycja_warszawa": "50",
+    "typ_rankingu": "licea"
+  },
+  "IV LO im. Adama Mickiewicza": {
+    "pozycja_warszawa": "51",
+    "typ_rankingu": "licea"
+  },
+  "Korczakowskie LO": {
+    "pozycja_warszawa": "52",
+    "typ_rankingu": "licea"
+  },
+  "LXXXIII LO im. Emiliana Konopczyńskiego": {
+    "pozycja_warszawa": "53",
+    "typ_rankingu": "licea"
+  },
+  "XLIV LO im. Stefana Banacha": {
+    "pozycja_warszawa": "54",
+    "typ_rankingu": "licea"
+  },
+  "Niepubliczne LO Montessori": {
+    "pozycja_warszawa": "55",
+    "typ_rankingu": "licea"
+  },
+  "LO Niepubliczne nr 43 z Oddz. Dwujęz. im. Lotników Amerykańskich": {
+    "pozycja_warszawa": "56",
+    "typ_rankingu": "licea"
+  },
+  "Społeczne LO nr 25 im. Marzenny Okońskiej": {
+    "pozycja_warszawa": "57=",
+    "typ_rankingu": "licea"
+  },
+  "XXX LO im. Jana Śniadeckiego": {
+    "pozycja_warszawa": "57",
+    "typ_rankingu": "licea"
+  },
+  "XLVII LO im. Stanisława Wyspiańskiego": {
+    "pozycja_warszawa": "58",
+    "typ_rankingu": "licea"
+  },
+  "Polonijne LO Niepubliczne \"Klasyk\"": {
+    "pozycja_warszawa": "59",
+    "typ_rankingu": "licea"
+  },
+  "LO Niepubliczne nr 40": {
+    "pozycja_warszawa": "60",
+    "typ_rankingu": "licea"
+  },
+  "LXXX LO im. Leopolda Staffa": {
+    "pozycja_warszawa": "61",
+    "typ_rankingu": "licea"
+  },
+  "XLVIII LO im. Edwarda Dembowskiego": {
+    "pozycja_warszawa": "62",
+    "typ_rankingu": "licea"
+  },
+  "Ogólnokszt. Szkoła Muz. II st. im. Z. Brzewskiego": {
+    "pozycja_warszawa": "63",
+    "typ_rankingu": "licea"
+  },
+  "I LO z Oddz. Integrac. im. B. Limanowskiego": {
+    "pozycja_warszawa": "64",
+    "typ_rankingu": "licea"
+  },
+  "CLIX LO im. Króla Jana III Sobieskiego": {
+    "pozycja_warszawa": "65",
+    "typ_rankingu": "licea"
+  },
+  "LO LifeSkills Nr 1": {
+    "pozycja_warszawa": "66",
+    "typ_rankingu": "licea"
+  },
+  "Akademickie LO przy PJATK": {
+    "pozycja_warszawa": "67",
+    "typ_rankingu": "licea"
+  },
+  "LXXV LO im. Jana III Sobieskiego": {
+    "pozycja_warszawa": "68",
+    "typ_rankingu": "licea"
+  },
+  "XLII LO im. Marii Konopnickiej": {
+    "pozycja_warszawa": "69",
+    "typ_rankingu": "licea"
+  },
+  "XIII LO z Oddz. Dwujęz. im. płk. L. Lisa-Kuli": {
+    "pozycja_warszawa": "70",
+    "typ_rankingu": "licea"
+  },
+  "Społeczne LO nr 1 im. Jana Nowaka-Jeziorańskiego STO": {
+    "pozycja_warszawa": "71",
+    "typ_rankingu": "licea"
+  },
+  "CXXXVII LO z Oddz. Dwujęz. im. R. Schumana": {
+    "pozycja_warszawa": "72",
+    "typ_rankingu": "licea"
+  },
+  "CV LO im. Zbigniewa Herberta": {
+    "pozycja_warszawa": "73",
+    "typ_rankingu": "licea"
+  },
+  "21 Społeczne LO im. Jerzego Grotowskiego": {
+    "pozycja_warszawa": "74",
+    "typ_rankingu": "licea"
+  },
+  "XXXVIII LO im. Stanisława Kostki Potockiego": {
+    "pozycja_warszawa": "75",
+    "typ_rankingu": "licea"
+  },
+  "L LO z Oddziałami Integracyjnymi im. Ruy Barbosy": {
+    "pozycja_warszawa": "76",
+    "typ_rankingu": "licea"
+  },
+  "Państwowe Liceum Sztuk Plastycznych im. W. Gersona": {
+    "pozycja_warszawa": "77",
+    "typ_rankingu": "licea"
+  },
+  "III LO im. gen. Józefa Sowińskiego": {
+    "pozycja_warszawa": "78",
+    "typ_rankingu": "licea"
+  },
+  "LO Niepubliczne nr 6": {
+    "pozycja_warszawa": "79",
+    "typ_rankingu": "licea"
+  },
+  "CLXI LO im. Władysława Bartoszewskiego": {
+    "pozycja_warszawa": "80",
+    "typ_rankingu": "licea"
+  },
+  "CLVIII LO z Oddz. Dwujęz. im. Księżnej Izabeli Czartoryskiej": {
+    "pozycja_warszawa": "81",
+    "typ_rankingu": "licea"
+  },
+  "XCIX LO z Oddz. Dwujęz. im. Zbigniewa Herberta": {
+    "pozycja_warszawa": "82",
+    "typ_rankingu": "licea"
+  },
+  "CXIX LO im. Jacka Kuronia": {
+    "pozycja_warszawa": "83",
+    "typ_rankingu": "licea"
+  },
+  "Liceum Filmowe z Oddz. Dwujęz. przy WSF": {
+    "pozycja_warszawa": "84",
+    "typ_rankingu": "licea"
+  },
+  "XXV LO im. Józefa Wybickiego": {
+    "pozycja_warszawa": "85",
+    "typ_rankingu": "licea"
+  },
+  "Wawerska Szkoła Realna": {
+    "pozycja_warszawa": "86",
+    "typ_rankingu": "licea"
+  },
+  "LO TE Vizja z Oddziałami Dwujęzycznymi": {
+    "pozycja_warszawa": "87",
+    "typ_rankingu": "licea"
+  },
+  "LXIII LO im. Lajosa Kossutha": {
+    "pozycja_warszawa": "88",
+    "typ_rankingu": "licea"
+  },
+  "CLXIII LO im. Czesława Niemena": {
+    "pozycja_warszawa": "89",
+    "typ_rankingu": "licea"
+  },
+  "Społeczne Liceum Ogólnokształcące nr 99 STO": {
+    "pozycja_warszawa": "90",
+    "typ_rankingu": "licea"
+  },
+  "Prywatne LO z Oddz. Dwujęz. im. Cecylii Plater-Zyberkówny": {
+    "pozycja_warszawa": "91",
+    "typ_rankingu": "licea"
+  },
+  "Państwowa Ogólnokszt. Szkoła Muz. im. G. Bacewicz": {
+    "pozycja_warszawa": "92",
+    "typ_rankingu": "licea"
+  },
+  "Publiczne LO im. bł. ks. Romana Archutowskiego": {
+    "pozycja_warszawa": "93",
+    "typ_rankingu": "licea"
+  },
+  "XLIII LO im. Kazimierza Wielkiego": {
+    "pozycja_warszawa": "94",
+    "typ_rankingu": "licea"
+  },
+  "LXV LO z Oddz. Integracyjnymi im. gen. Józefa Bema": {
+    "pozycja_warszawa": "95",
+    "typ_rankingu": "licea"
+  },
+  "Ogólnokształcąca Szkoła Muzyczna II st. im. Mariana Sawy": {
+    "pozycja_warszawa": "96",
+    "typ_rankingu": "licea"
+  },
+  "CLX LO im. gen. dyw. Stefana Roweckiego \"Grota\"": {
+    "pozycja_warszawa": "97",
+    "typ_rankingu": "licea"
+  },
+  "Akademickie LO Menedżerskiej Akademii Nauk Stosowanych": {
+    "pozycja_warszawa": "98",
+    "typ_rankingu": "licea"
+  },
+  "Katolickie LO im. św. Pawła z Tarsu": {
+    "pozycja_warszawa": "99",
+    "typ_rankingu": "licea"
+  },
+  "LO Społeczne Nr 17": {
+    "pozycja_warszawa": "100",
+    "typ_rankingu": "licea"
+  },
+  "Technikum Mechatroniczne nr 1 im. P. Drzewieckiego": {
+    "pozycja_warszawa": "1",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 9 Lotnicze im. Bohaterów Narwiku": {
+    "pozycja_warszawa": "2",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Kinematograficzno-Komputerowe im. K. Kieślowskiego": {
+    "pozycja_warszawa": "3",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Elektroniczne nr 1": {
+    "pozycja_warszawa": "4",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Archit.-Budowlane  im. St. Noakowskiego": {
+    "pozycja_warszawa": "5",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Bud. i Arch. nr 1 im. prof. Z. Mączyńskiego": {
+    "pozycja_warszawa": "6",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Łączności im. prof. J. Groszkowskiego": {
+    "pozycja_warszawa": "7",
+    "typ_rankingu": "technika"
+  },
+  "Technikum. Poligraficzne": {
+    "pozycja_warszawa": "8",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Elektr. nr 3 im. Żołnierzy AK \"Żywiciel\"": {
+    "pozycja_warszawa": "9",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 27 im. prof. J. Zawadzkiego": {
+    "pozycja_warszawa": "10",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Ekonomiczne nr 1 im. Mikołaja Kopernika": {
+    "pozycja_warszawa": "11",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Fototechniczne": {
+    "pozycja_warszawa": "12",
+    "typ_rankingu": "technika"
+  },
+  "Tech. Geol.-Geod.-Drog. im. St. Kluźniaka": {
+    "pozycja_warszawa": "13",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 23 im. F. Skarbka (ZS nr 32)": {
+    "pozycja_warszawa": "14",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 3 im. Ludwika Krzywickiego": {
+    "pozycja_warszawa": "15",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Gastronomiczno-Hotelarskie nr 1": {
+    "pozycja_warszawa": "16",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 11  im. Piotra Wysockiego": {
+    "pozycja_warszawa": "17",
+    "typ_rankingu": "technika"
+  },
+  "Tech. Odzieżowe i Fryzjerskie im. M. Bratkowskiej": {
+    "pozycja_warszawa": "18",
+    "typ_rankingu": "technika"
+  },
+  "Prywatne Technikum Weterynarii nr 1": {
+    "pozycja_warszawa": "19",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 26 (ZS im. M. Konarskiego)": {
+    "pozycja_warszawa": "20",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 12 (ZS nr 12 im. Olimp. Polskich)": {
+    "pozycja_warszawa": "21",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 7 (ZS im. inż. St. Wysockiego)": {
+    "pozycja_warszawa": "22",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Księgarskie im. Stefana Żeromskiego": {
+    "pozycja_warszawa": "23",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Ogrodnicze (ZS nr 39)": {
+    "pozycja_warszawa": "24",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Gastronomiczno-Hotelarskie nr 2": {
+    "pozycja_warszawa": "25",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Mechaniczne nr 7 im. Jana Kilińskiego": {
+    "pozycja_warszawa": "26",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 10 im. E. Kwiatkowskiego": {
+    "pozycja_warszawa": "27",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Samochodowe nr 1 im. R. Pijanowskiego": {
+    "pozycja_warszawa": "27",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 24 (ZS nr 26)": {
+    "pozycja_warszawa": "29",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Ekonomiczne nr 5": {
+    "pozycja_warszawa": "30",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Hotelarsko-Turyst.-Gastronom. nr 21": {
+    "pozycja_warszawa": "31",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 29": {
+    "pozycja_warszawa": "32",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 2 z Oddz. Integracyjnymi": {
+    "pozycja_warszawa": "33",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Ekonomiczne nr 8": {
+    "pozycja_warszawa": "34",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Samochodowe nr 2 im. Cz. Orłowskiego": {
+    "pozycja_warszawa": "35",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Elektryczne nr 2 im. Synów Pułku": {
+    "pozycja_warszawa": "36",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 25 im. Stanisława Staszica": {
+    "pozycja_warszawa": "37",
+    "typ_rankingu": "technika"
+  },
+  "Technikum Mechaniczne nr 5 im. S. Starzyńskiego": {
+    "pozycja_warszawa": "38",
+    "typ_rankingu": "technika"
+  },
+  "Tech. Budowlane nr 5 im. prof. S. Bryły": {
+    "pozycja_warszawa": "39",
+    "typ_rankingu": "technika"
+  },
+  "Technikum nr 8 im. Jana Karskiego": {
+    "pozycja_warszawa": "40",
+    "typ_rankingu": "technika"
+  },
+  "Niepubliczne Technikum Usługowe ZDZ": {
+    "pozycja_warszawa": "41",
+    "typ_rankingu": "technika"
+  }
+}
